@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/cnapp-dashboard-react/static/css/main.ec1e2ad4.css",
+    "main.js": "/cnapp-dashboard-react/static/js/main.2b39b6b6.js",
+    "index.html": "/cnapp-dashboard-react/index.html",
+    "main.ec1e2ad4.css.map": "/cnapp-dashboard-react/static/css/main.ec1e2ad4.css.map",
+    "main.2b39b6b6.js.map": "/cnapp-dashboard-react/static/js/main.2b39b6b6.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.ec1e2ad4.css",
+    "static/js/main.2b39b6b6.js"
+  ]
+}
